@@ -1,0 +1,827 @@
+{
+  "toolchain": "leanprover/lean4:v4.37.1",
+  "packages": {
+    "Cli": "34f029c3662d55f9d83b8231c636030769aaa555",
+    "LeanSearchClient": "bb1df0f7eae8bd95584b37b5f6bd33c6440d2e3c",
+    "Qq": "18f91fdfbd847b5caa9f53cab0431d61a070bb7e",
+    "TauCeti": "a02847bdf0813dc023556012e50e2688e974750e",
+    "aesop": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+    "batteries": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+    "importGraph": "f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4",
+    "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+    "plausible": "a8bf4891aaf66ddc65658bd750547a9bf92d24e9",
+    "proofwidgets": "b73b2425e20b658d63cd5ae2ed30be6348834470"
+  },
+  "sources_sha256": "fa6472f793483443ee5f85ae081c8cd0285c2b844bc2ad66178ccd4a6201c27e",
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "comparator_targets": [
+    "ArchimedeanHeightPairing.height_exists",
+    "ArchimedeanHeightPairing.Height.unique",
+    "ArchimedeanHeightPairing.Height.symmetric",
+    "ArchimedeanHeightPairing.Height.positive",
+    "ArchimedeanHeightPairing.Height.cauchy",
+    "ArchimedeanHeightPairing.normalized_potential",
+    "ArchimedeanHeightPairing.Height.extension",
+    "ArchimedeanHeightPairing.Height.removable_iff",
+    "ArchimedeanHeightPairing.finite_components",
+    "ArchimedeanHeightPairing.intrinsic_degrees",
+    "ArchimedeanHeightPairing.intrinsic_matrix",
+    "ArchimedeanHeightPairing.penrose_unique",
+    "ArchimedeanHeightPairing.intersection_properties",
+    "ArchimedeanHeightPairing.Height.matrix_formula",
+    "ArchimedeanHeightPairing.Height.spectral_limit",
+    "ArchimedeanHeightPairing.central_volume",
+    "ArchimedeanHeightPairing.fiber_integral_of_Lp_bound",
+    "ArchimedeanHeightPairing.central_convergence_compactness",
+    "ArchimedeanHeightPairing.fiber_integral_continuity_central_convergence",
+    "ArchimedeanHeightPairing.Height.reduced_limit",
+    "ArchimedeanHeightPairing.Height.continuous_extension",
+    "ArchimedeanHeightPairing.smooth_potential",
+    "ArchimedeanHeightPairing.Height.smooth",
+    "ArchimedeanHeightPairing.Height.self_coefficient",
+    "ArchimedeanHeightPairing.Fibre.extend",
+    "ArchimedeanHeightPairing.Fibre.smooth",
+    "ArchimedeanHeightPairing.horizontal_log",
+    "ArchimedeanHeightPairing.AppendixA.vertical_log",
+    "ArchimedeanHeightPairing.AppendixA.reduced_log",
+    "ArchimedeanHeightPairing.Cartier.pairings",
+    "ArchimedeanHeightPairing.Cartier.height_formula",
+    "ArchimedeanHeightPairing.Hodge.Coordinates.dynamics",
+    "ArchimedeanHeightPairing.Elliptic.local_obstruction",
+    "ArchimedeanHeightPairing.Elliptic.twists",
+    "ArchimedeanHeightPairing.Elliptic.ricci_sequence",
+    "ArchimedeanHeightPairing.Elliptic.calabi_sequence",
+    "ArchimedeanHeightPairing.Appendices.examples"
+  ],
+  "theorems": {
+    "ArchimedeanHeightPairing.Appendices.examples": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.appendix_C": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.remark_C2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.explicit_K3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Weierstrass.isK3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Tate.Family.obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Tate.Family.comparison": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Tate.Family.global_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Tate.Cusp.family": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.SemiFlat.Motion.example": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.SemiFlat.Motion.of_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.SemiFlat.split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.height_exists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Height.unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Height.symmetric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Height.positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Height.cauchy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.normalized_potential": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Height.extension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Height.removable_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.finite_components": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.intrinsic_degrees": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.intrinsic_matrix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.penrose_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.intersection_properties": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Height.matrix_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.central_volume": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.fiber_integral_of_Lp_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.fiber_integral_of_small_contribution": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.fiber_integral_away_from_critical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Central.Volume.tube": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Central.Volume.of_lp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Central.joint_iff_chart": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Central.Hypotheses.of_limits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Central.hypotheses_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Central.Volume.gradient_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Central.neighborhood_basis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.central_convergence_compactness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Central.compactness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Central.component_constant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Central.energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Central.tests": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.fiber_integral_continuity_central_convergence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Central.harmonic_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Branches.extended_germs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Branches.Selection.hypotheses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Branches.scaled_residual_central": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Branches.scaled_moment_central": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.small_modes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.low_by_parts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.high_hypotheses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.high_central_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Height.reduced_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Height.continuous_extension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.smooth_potential": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Height.smooth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Elliptic.calabi_sequence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Interior.Cube.estimate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Central.weyl": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Height.spectral_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Height.self_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Fibre.extend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Fibre.smooth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.horizontal_log": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.AppendixA.vertical_log": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.AppendixA.reduced_log": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Cartier.pairings": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Cartier.height_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Hodge.Coordinates.dynamics": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Elliptic.local_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Elliptic.twists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Elliptic.ricci_sequence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Height.finite_part_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Resolution.Family.corrected_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Resolution.Family.against_scaled": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Resolution.Family.Growth.finite_part": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Resolution.Neutral.testing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Branches.logarithmic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Branches.Labels.approximate_eigenfunctions": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Branches.scaled_residual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.rates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Branches.degree_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.VerticalOrder.reciprocity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Branches.vertical_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Branches.chern_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.PowerChange.formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Cartier.identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Cartier.extension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Over.Equation.removable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Fibration.pairing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Current.convergence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Hodge.Action.finite_image": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Hodge.Coordinates.current": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Hodge.Marking.boundary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Elliptic.nonstationary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Elliptic.exists_nonflat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Elliptic.Patch.Translation.local_flat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Elliptic.mass_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Elliptic.obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.estimates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixB.local_estimates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.algebraic_estimates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.analytic_estimates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.nodal_example": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.logModulusConcaveAndCoordStep_proof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixB.nodalPeriodNormalizationStep_proof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixB.picardLefschetzTateParamStep_proof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixB.tubularInverseAndBaseCoordStep_proof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixB.lemK3InUniformization_proof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixB.propB2PotentialAndIntegrabilityStep_proof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixB.propNonHolderExample_proof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.WeierstrassInvariants.appCWeierstrassK3Step_proof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.BlowupI2.appCA1BlowupI2Step_proof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.SectionAndMultiplier.appCSectionAndMultiplierStep_proof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.RemarkC2.remarkC2IrreducibleI1_proof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.FiniteIndexSubgroup.finiteIndexSubgroupStep_proof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.semiFlatCurrentConvergenceStep_proof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.tateAndHarmonicExtensionStep_proof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.sncFiberIntegralHolderStep_proof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.propNonHolderDynamical_proof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.remarkC2DynamicalNonHolder_proof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.correlation_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Branches.scaled_moment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.general": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.little_o": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.uniform": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "dependency_counts": {
+    "ArchimedeanHeightPairing.Appendices.examples": 147647,
+    "ArchimedeanHeightPairing.appendix_C": 147631,
+    "ArchimedeanHeightPairing.remark_C2": 147631,
+    "ArchimedeanHeightPairing.explicit_K3": 147630,
+    "ArchimedeanHeightPairing.Weierstrass.isK3": 106168,
+    "ArchimedeanHeightPairing.Tate.Family.obstruction": 119068,
+    "ArchimedeanHeightPairing.Tate.Family.comparison": 71495,
+    "ArchimedeanHeightPairing.Tate.Family.global_obstruction": 119297,
+    "ArchimedeanHeightPairing.Tate.Cusp.family": 50135,
+    "ArchimedeanHeightPairing.SemiFlat.Motion.example": 121047,
+    "ArchimedeanHeightPairing.SemiFlat.Motion.of_split": 119848,
+    "ArchimedeanHeightPairing.SemiFlat.split": 120312,
+    "ArchimedeanHeightPairing.height_exists": 71019,
+    "ArchimedeanHeightPairing.Height.unique": 71010,
+    "ArchimedeanHeightPairing.Height.symmetric": 71012,
+    "ArchimedeanHeightPairing.Height.positive": 71247,
+    "ArchimedeanHeightPairing.Height.cauchy": 71287,
+    "ArchimedeanHeightPairing.normalized_potential": 71023,
+    "ArchimedeanHeightPairing.Height.extension": 118494,
+    "ArchimedeanHeightPairing.Height.removable_iff": 118497,
+    "ArchimedeanHeightPairing.finite_components": 70196,
+    "ArchimedeanHeightPairing.intrinsic_degrees": 94323,
+    "ArchimedeanHeightPairing.intrinsic_matrix": 104265,
+    "ArchimedeanHeightPairing.penrose_unique": 34681,
+    "ArchimedeanHeightPairing.intersection_properties": 104284,
+    "ArchimedeanHeightPairing.Height.matrix_formula": 118796,
+    "ArchimedeanHeightPairing.central_volume": 94232,
+    "ArchimedeanHeightPairing.fiber_integral_of_Lp_bound": 98229,
+    "ArchimedeanHeightPairing.fiber_integral_of_small_contribution": 58603,
+    "ArchimedeanHeightPairing.fiber_integral_away_from_critical": 58605,
+    "ArchimedeanHeightPairing.Central.Volume.tube": 97991,
+    "ArchimedeanHeightPairing.Central.Volume.of_lp": 57861,
+    "ArchimedeanHeightPairing.Central.joint_iff_chart": 29977,
+    "ArchimedeanHeightPairing.Central.Hypotheses.of_limits": 35194,
+    "ArchimedeanHeightPairing.Central.hypotheses_iff": 58932,
+    "ArchimedeanHeightPairing.Central.Volume.gradient_power": 59029,
+    "ArchimedeanHeightPairing.Central.neighborhood_basis": 87153,
+    "ArchimedeanHeightPairing.central_convergence_compactness": 106707,
+    "ArchimedeanHeightPairing.Central.compactness": 105163,
+    "ArchimedeanHeightPairing.Central.component_constant": 94362,
+    "ArchimedeanHeightPairing.Central.energy": 59070,
+    "ArchimedeanHeightPairing.Central.tests": 98253,
+    "ArchimedeanHeightPairing.fiber_integral_continuity_central_convergence": 106789,
+    "ArchimedeanHeightPairing.Central.harmonic_limit": 106800,
+    "ArchimedeanHeightPairing.Branches.extended_germs": 86617,
+    "ArchimedeanHeightPairing.Branches.Selection.hypotheses": 118383,
+    "ArchimedeanHeightPairing.Branches.scaled_residual_central": 123187,
+    "ArchimedeanHeightPairing.Branches.scaled_moment_central": 123203,
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.small_modes": 123219,
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.low_by_parts": 123243,
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.high_hypotheses": 123254,
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.high_central_integral": 123258,
+    "ArchimedeanHeightPairing.Height.reduced_limit": 123282,
+    "ArchimedeanHeightPairing.Height.continuous_extension": 123502,
+    "ArchimedeanHeightPairing.smooth_potential": 72597,
+    "ArchimedeanHeightPairing.Height.smooth": 72600,
+    "ArchimedeanHeightPairing.Elliptic.calabi_sequence": 120944,
+    "ArchimedeanHeightPairing.Interior.Cube.estimate": 57874,
+    "ArchimedeanHeightPairing.Central.weyl": 53863,
+    "ArchimedeanHeightPairing.Height.spectral_limit": 123448,
+    "ArchimedeanHeightPairing.Height.self_coefficient": 118715,
+    "ArchimedeanHeightPairing.Fibre.extend": 92988,
+    "ArchimedeanHeightPairing.Fibre.smooth": 93102,
+    "ArchimedeanHeightPairing.horizontal_log": 87478,
+    "ArchimedeanHeightPairing.AppendixA.vertical_log": 94914,
+    "ArchimedeanHeightPairing.AppendixA.reduced_log": 94916,
+    "ArchimedeanHeightPairing.Cartier.pairings": 72290,
+    "ArchimedeanHeightPairing.Cartier.height_formula": 118716,
+    "ArchimedeanHeightPairing.Hodge.Coordinates.dynamics": 119267,
+    "ArchimedeanHeightPairing.Elliptic.local_obstruction": 62505,
+    "ArchimedeanHeightPairing.Elliptic.twists": 120844,
+    "ArchimedeanHeightPairing.Elliptic.ricci_sequence": 120851,
+    "ArchimedeanHeightPairing.Height.finite_part_value": 118413,
+    "ArchimedeanHeightPairing.Resolution.Family.corrected_limit": 118399,
+    "ArchimedeanHeightPairing.Resolution.Family.against_scaled": 118376,
+    "ArchimedeanHeightPairing.Resolution.Family.Growth.finite_part": 73922,
+    "ArchimedeanHeightPairing.Resolution.Neutral.testing": 62694,
+    "ArchimedeanHeightPairing.Branches.logarithmic": 61775,
+    "ArchimedeanHeightPairing.Branches.Labels.approximate_eigenfunctions": 118308,
+    "ArchimedeanHeightPairing.Branches.scaled_residual": 118415,
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.rates": 118047,
+    "ArchimedeanHeightPairing.Branches.degree_iff": 92556,
+    "ArchimedeanHeightPairing.VerticalOrder.reciprocity": 61981,
+    "ArchimedeanHeightPairing.Branches.vertical_order": 102429,
+    "ArchimedeanHeightPairing.Branches.chern_iff": 102544,
+    "ArchimedeanHeightPairing.PowerChange.formula": 118669,
+    "ArchimedeanHeightPairing.Cartier.identity": 59191,
+    "ArchimedeanHeightPairing.Cartier.extension": 118713,
+    "ArchimedeanHeightPairing.Over.Equation.removable": 118628,
+    "ArchimedeanHeightPairing.Fibration.pairing": 118759,
+    "ArchimedeanHeightPairing.Current.convergence": 118871,
+    "ArchimedeanHeightPairing.Hodge.Action.finite_image": 28655,
+    "ArchimedeanHeightPairing.Hodge.Coordinates.current": 118953,
+    "ArchimedeanHeightPairing.Hodge.Marking.boundary": 56068,
+    "ArchimedeanHeightPairing.Elliptic.nonstationary": 60088,
+    "ArchimedeanHeightPairing.Elliptic.exists_nonflat": 60827,
+    "ArchimedeanHeightPairing.Elliptic.Patch.Translation.local_flat": 31025,
+    "ArchimedeanHeightPairing.Elliptic.mass_pos": 63447,
+    "ArchimedeanHeightPairing.Elliptic.obstruction": 62501,
+    "ArchimedeanHeightPairing.NonHolder.estimates": 56180,
+    "ArchimedeanHeightPairing.NonHolder.AppendixB.local_estimates": 52249,
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.algebraic_estimates": 28162,
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.analytic_estimates": 52764,
+    "ArchimedeanHeightPairing.NonHolder.nodal_example": 51819,
+    "ArchimedeanHeightPairing.NonHolder.logModulusConcaveAndCoordStep_proof": 47580,
+    "ArchimedeanHeightPairing.NonHolder.AppendixB.nodalPeriodNormalizationStep_proof": 47436,
+    "ArchimedeanHeightPairing.NonHolder.AppendixB.picardLefschetzTateParamStep_proof": 47622,
+    "ArchimedeanHeightPairing.NonHolder.AppendixB.tubularInverseAndBaseCoordStep_proof": 48002,
+    "ArchimedeanHeightPairing.NonHolder.AppendixB.lemK3InUniformization_proof": 48339,
+    "ArchimedeanHeightPairing.NonHolder.AppendixB.propB2PotentialAndIntegrabilityStep_proof": 49178,
+    "ArchimedeanHeightPairing.NonHolder.AppendixB.propNonHolderExample_proof": 51816,
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.WeierstrassInvariants.appCWeierstrassK3Step_proof": 24437,
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.BlowupI2.appCA1BlowupI2Step_proof": 20743,
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.SectionAndMultiplier.appCSectionAndMultiplierStep_proof": 17982,
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.RemarkC2.remarkC2IrreducibleI1_proof": 24492,
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.FiniteIndexSubgroup.finiteIndexSubgroupStep_proof": 17954,
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.semiFlatCurrentConvergenceStep_proof": 48153,
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.tateAndHarmonicExtensionStep_proof": 49266,
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.sncFiberIntegralHolderStep_proof": 47834,
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.propNonHolderDynamical_proof": 50433,
+    "ArchimedeanHeightPairing.NonHolder.AppendixC.remarkC2DynamicalNonHolder_proof": 50435,
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.correlation_limit": 118474,
+    "ArchimedeanHeightPairing.Branches.scaled_moment": 118457,
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.general": 117169,
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.little_o": 117965,
+    "ArchimedeanHeightPairing.Resolution.Family.Modes.uniform": 118037
+  },
+  "scope_tests": {
+    "ArchimedeanHeightPairing.Boundary.outer_boundary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

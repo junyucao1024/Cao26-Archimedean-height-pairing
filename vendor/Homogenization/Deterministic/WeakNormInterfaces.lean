@@ -1,0 +1,4 @@
+module
+
+public import Homogenization.Deterministic.WeakNormInterfaces.Definitions
+public import Homogenization.Deterministic.WeakNormInterfaces.Bounds

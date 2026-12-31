@@ -1,0 +1,5 @@
+module
+
+public import Homogenization.Sobolev.Foundations.CubeReflection.Folding.Geometry
+public import Homogenization.Sobolev.Foundations.CubeReflection.Folding.BlockDecomposition
+public import Homogenization.Sobolev.Foundations.CubeReflection.Folding.BlockIntegrals

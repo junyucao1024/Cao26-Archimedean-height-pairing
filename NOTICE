@@ -1,0 +1,28 @@
+Cao26-Archimedean-height-pairing
+
+Copyright (c) 2026 Junyu Cao
+
+The Apache License, Version 2.0 (LICENSE) covers the original contributions
+to this repository. The paper is cited at https://arxiv.org/abs/2603.04802
+and is distributed separately. Third-party materials retain their own
+copyrights and licence terms.
+
+The inventory in vendor-licenses/sources.json identifies individual files
+and modifications. See vendor-licenses/README.md for source versions,
+licences, authorship, modifications and additional notices.
+
+The CalabiYau and Comparator modules adapt wxkj99/calabi-yau. Its NOTICE
+and the notices for differential-geometry and DeGiorgi are reproduced
+under vendor-licenses/calabiyau. The Homogenization modules adapt
+Scott Armstrong and Tuomo Kuusi's CoarseGraining. Other vendored
+libraries include resolutionorg/hironaka, openai/math and
+MingchenXia/pshd-lean. Each retains its original licence and notices.
+
+The Tau Ceti contributors, Copyright (c) 2026.
+ArchimedeanHeightPairing/Fibration/Sphere.lean and Challenge.lean
+adapt parts of TauCeti's OnePoint manifold implementation. See
+vendor-licenses/tauceti for the original licence and modification notice.
+
+The project layout, metadata conventions and metadata validator use
+PalomarTemplate, Apache License, Version 2.0.
+https://github.com/PalomarRegistry/PalomarTemplate/tree/40509cb5b9a2721d6b662ad4f44dcb59e1b7d3b6

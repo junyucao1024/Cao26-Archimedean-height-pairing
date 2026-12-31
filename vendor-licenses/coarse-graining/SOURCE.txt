@@ -1,0 +1,8 @@
+Source: https://github.com/scottnarmstrong/CoarseGraining
+Commit: 310d1a6bab3ba2d398cdaffec32f3c9d4b5a24be
+Authors: Scott Armstrong and Tuomo Kuusi
+Title: CoarseGraining: a Lean 4 formalization of Coarse-Graining Theory for Elliptic Equations
+License: Apache-2.0
+Toolchain: leanprover/lean4:v4.35.0-rc2
+Use: the dependency closure of ScalarPoissonHessianTwo and ScalarPoissonHessianAboveTwo in Homogenization.Sobolev.Foundations.CubeCalderonZygmund
+Port: only the Lean source modules needed for the estimates are included. The modified files carry an adaptation notice. Original and modified digests are recorded in upstream.json and ../sources.json.
